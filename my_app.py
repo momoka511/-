@@ -36,7 +36,7 @@ if st.button("運勢を占う！"):
             st.markdown(f"<h2 style='color: {hex_code};'>{lucky_color_name}</h2>", unsafe_allow_html=True)
         with col2:
             st.write("**ラッキーアイテム**")
-            st.subheader(f"🍎 {lucky_item}")
+            st.subheader(f" {lucky_item}")
 
         # --- 2. X（Twitter）シェアボタン（追加！） ---
         st.divider()
@@ -49,4 +49,5 @@ if st.button("運勢を占う！"):
         st.link_button("結果をXでシェアする 🚀", share_url)
         
     else:
+
         st.warning("名前を入力してくださいね！")
